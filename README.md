@@ -18,11 +18,15 @@ An AI-assisted extension of the open-source Shattered Pixel Dungeon, focused on 
 
 ## kOS Learning / AFC — flight telemetry and analysis
 
-An experimental Kerbal Space Program project exploring kOS flight automation and telemetry. A local read-only viewer presents flight data, including live telemetry and an orbit view; the analysis tooling uses Python, Streamlit, and Plotly. The work is in development, and no training-improvement result is claimed here.
+An experimental Kerbal Space Program project exploring kOS flight automation and telemetry. A local read-only viewer presents flight data, including live telemetry and an orbit view; the analysis tooling uses Python, Streamlit, and Plotly. The work is in development, and no training-improvement result is claimed here. Much of the current logic was developed without scikit-learn. Integrating scikit-learn is a planned future architecture change, not a current capability.
 
 ![Illustrative kOS live telemetry and orbit view](project-evidence/kOS-live-telemetry-all-examples.png)
 
 *The displayed telemetry values were temporarily edited in the browser as examples. They are illustrative, not recorded flight data.*
+
+![AFC campaign score history](project-evidence/kOS-campaign-run-score.png)
+
+*The scorecard shows raw scores across 221 records with the same objective signature. The visible latest trials are marked EXCLUDE; this is score history, not verified evidence of training improvement.*
 
 ## Other recent work
 
