@@ -28,6 +28,10 @@ An experimental Kerbal Space Program project exploring kOS flight automation and
 
 *The scorecard shows raw scores across 221 records with the same objective signature. The visible latest trials are marked EXCLUDE; this is score history, not verified evidence of training improvement.*
 
+![AFC flight replay with history graphs and orbit view](project-evidence/kOS-AeroEquus-flight-replay.png)
+
+*A flight replay from the local viewer, showing flight history and an orbit view.*
+
 ## Other recent work
 
 **Product Pricing Intelligence** — an academic applied machine-learning project exploring price estimation from product descriptions, categories, and observed prices using Python, pandas, and scikit-learn. Submitted as academic work.
