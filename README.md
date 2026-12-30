@@ -1,27 +1,35 @@
-# 🧰 personal-projects
+# Personal Projects
 
-A curated collection of small, self-contained tools, automations, and personal scripts I've built for learning, productivity, or everyday problem-solving.
+A collection of projects in computational geometry, replay and telemetry, applied machine learning, and practical automation. The work includes AI-assisted development, testing, and iteration. This repository contains a public utility and selected project evidence; the source for the highlighted works in progress remains private.
 
-These projects range from:
-- 🔗 Obsidian note automations
-- ⚙️ Utility scripts for local workflows
-- 📅 Personal task organizers and macros
-- 🧪 Experimental code and prototypes
+## ShadowSculpt — computational geometry and 3D printing
 
-Each project lives in its own folder with a brief README and is intended to be understandable, adaptable, and useful — even if small in scope.
+[ShadowSculpt](https://shadowsculpt.com) is a work-in-progress platform for customizable 3D-printable sculptures that reveal different images from different viewpoints. It combines computational geometry experiments with an evolving storefront. The public site is unfinished; the source is private.
 
----
+![ShadowSculpt's work-in-progress homepage](project-evidence/ShadowSculpt-homepage.png)
 
-### 📁 Example Projects
+## Shattered Pixel Dungeon — replay consistency
 
-- [`excalidraw-linker`](./excalidraw-linker)  
-  Create and organize Excalidraw canvas files in a mirrored folder structure in Obsidian, with backlinking and pane automation.
+An AI-assisted extension of the open-source Shattered Pixel Dungeon, focused on recording and replaying gameplay and improving replay consistency across runtimes. Machine learning is a longer-term goal, not a completed training system. The research source remains private.
 
----
+![Rendered desktop replay report](project-evidence/Shattered-desktop-replay-evidence.png)
 
-### 🧠 Why This Exists
+*The rendered report records 59/59 decisions across a desktop replay set; these results have not been independently verified. The [S07-F checkpoint report](project-evidence/Shattered-S07-F-checkpoint.png) records additional focused tests, with device acceptance pending.*
 
-Not every useful idea needs a full application or complex architecture.  
-This repo is a space for building things that work — even if they only solve a problem for one person (me!).
+## kOS Learning / AFC — flight telemetry and analysis
 
-You're welcome to explore, fork, or adapt anything you find helpful.
+An experimental Kerbal Space Program project exploring kOS flight automation and telemetry. A local read-only viewer presents flight data, including live telemetry and an orbit view; the analysis tooling uses Python, Streamlit, and Plotly. The work is in development, and no training-improvement result is claimed here.
+
+![Illustrative kOS live telemetry and orbit view](project-evidence/kOS-live-telemetry-all-examples.png)
+
+*The displayed telemetry values were temporarily edited in the browser as examples. They are illustrative, not recorded flight data.*
+
+## Other recent work
+
+**Product Pricing Intelligence** — an academic applied machine-learning project exploring price estimation from product descriptions, categories, and observed prices using Python, pandas, and scikit-learn. Submitted as academic work.
+
+**Jellyfin DVD ingestion automation** — a Windows and PowerShell workflow prototype for optical-media ingestion, identification, and review for a Jellyfin library. Parts of the workflow remain under development.
+
+## Public utility
+
+[Excalidraw linker](./excalidraw-linker) creates and organizes Excalidraw canvas files in a mirrored folder structure in Obsidian, with backlinking and pane automation. Explore, fork, or adapt the utility.
