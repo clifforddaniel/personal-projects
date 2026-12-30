@@ -30,7 +30,9 @@ An experimental Kerbal Space Program project exploring kOS flight automation and
 
 ![AFC flight replay with history graphs and orbit view](project-evidence/kOS-AeroEquus-flight-replay.png)
 
-*A flight replay from the local viewer, showing flight history and an orbit view.*
+*A flight replay from the local viewer, showing flight history graphs and an orbit view. This demonstrates the inspection workflow, not a validated performance result.*
+
+Historical flight rescoring is exploratory: reconstructed objective and scoring provenance has not been fully reconciled with the campaign viewer, and the reconstructed controller means still require validation. Estimated ideal delta-v includes calculated remaining insertion cost, so it is not a measured fuel-saving result. No numerical training-improvement claim is made.
 
 ## Other recent work
 
